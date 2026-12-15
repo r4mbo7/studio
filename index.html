@@ -33,6 +33,9 @@ h1 em { font-style: normal; color: var(--ambre); }
 .game div { display: grid; gap: 14px; align-content: start; }
 .play { justify-self: start; font: 400 13px/1 var(--font-pixel); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--nuit); background: var(--ambre); padding: 13px 16px; box-shadow: var(--relief); }
 .play:hover { background: var(--creme); }
+.calls { display: flex; flex-wrap: wrap; gap: 12px; }
+.play-demo { color: var(--creme); background: transparent; border: 1px solid var(--bord); box-shadow: none; }
+.play-demo:hover { color: var(--nuit); }
 
 .about { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 28px; align-items: start; }
 .about img { width: 120px; height: 120px; display: block; }
@@ -58,8 +61,11 @@ footer { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-b
     <div>
       <span class="lab">Notre jeu</span>
       <h2 id="ozoboom">Ozoboom</h2>
-      <p class="muted">Survie coopérative dans un festival de psytrance. De 1 à 4 amis défendent le sound system contre des vagues de bad vibes, du coucher au lever du soleil. Jouable dès maintenant dans le navigateur.</p>
-      <a class="play" href="https://r4mbo7.github.io/Ozoboom/">Jouer</a>
+      <p class="muted">Survie coopérative dans un festival de psytrance. De 1 à 4 amis défendent le sound system contre des vagues de bad vibes, du coucher au lever du soleil. Démo gratuite dans le navigateur, jeu complet bientôt sur Steam.</p>
+      <div class="calls">
+        <a class="play" href="https://store.steampowered.com/app/5530780/Ozoboom/?utm_source=studio&amp;utm_medium=web&amp;utm_campaign=wishlist">Liste de souhaits Steam</a>
+        <a class="play play-demo" href="https://brothercos.itch.io/ozoboom">Jouer à la démo</a>
+      </div>
     </div>
   </section>
 
