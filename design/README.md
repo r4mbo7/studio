@@ -47,6 +47,6 @@ Le portrait d'abord, les blocs en accent. Le site est sombre uniquement.
 
 ## Ton
 
-Chaleureux, direct, en « on » : un ami qui montre son jeu. Signature : « Des jeux qui s'emboîtent, bloc par bloc. »
+Chaleureux, direct, en « on » : un ami qui montre son jeu. Signature : « Des jeux qui déboitent. »
 
 Les jeux gardent leur propre direction artistique ; BrotherCos signe en petit.
